@@ -1,20 +1,20 @@
 {
-  "name": "recap_core",
-  "package": "recap-core",
-  "version": "1.0.0",
-  "title": "مكتبة recap_core — مكتبة recap للغة APL للغة APL",
-  "description": "مكتبة recap للغة APL. كلمات عربية للغة APL تلف حزمة recap.",
-  "entry": "recap_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "recap-core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "recap_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-recap_core"
+ "name": "recap_core",
+ "package": "recap-core",
+ "version": "1.0.0",
+ "title": "مكتبة recap_core للغة APL",
+ "description": "مكتبة recap للغة APL. كلمات عربية للغة APL تلف حزمة recap.",
+ "entry": "recap_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "recap-core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "recap_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-recap_core"
 }
